@@ -1,4 +1,6 @@
 class Product:
+    """Class for storing product information."""
+
     name: str
     description: str
     price: float
@@ -11,6 +13,7 @@ class Product:
             price: float,
             quantity: int
     ) -> None:
+        """Initialize a product object."""
         self.name = name
         self.description = description
         self.price = price

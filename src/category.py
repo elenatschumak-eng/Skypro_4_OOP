@@ -2,6 +2,8 @@ from src.product import Product
 
 
 class Category:
+    """Class for storing category information."""
+
     name: str
     description: str
     products: list[Product]
@@ -15,6 +17,7 @@ class Category:
             description: str,
             products: list[Product]
     ) -> None:
+        """Initialize a category object."""
         self.name = name
         self.description = description
         self.products = products
